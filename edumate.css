@@ -1,0 +1,123 @@
+.sub {
+    background-color: aliceblue;
+    padding: 30px;
+}
+
+.body {
+    color: rgb(34, 186, 237);
+    text-align: center;
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.about {
+    color: black;
+    text-align: center;
+    font-size: 22px;
+}
+
+.btn {
+    color: #ffffff;
+    background-color: blue;
+    display: block;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border-radius: 3px solid blue;
+}
+
+.btn1 {
+    color: #ffffff;
+    background-color: blue;
+    padding: 3px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.features {
+    color: rgb(34, 163, 214);
+    margin-left: 30px;
+}
+
+.background {
+    background-color: rgb(217, 238, 238);
+}
+
+footer {
+    background-color: rgb(3, 34, 67);
+    text-align: center;
+    color: #ffffff;
+    padding: 15px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.uses {
+    box-sizing: border-box;
+    border: 1px solid #d0d1cc;
+    border-radius: 15px;
+    background-color: #ffffff;
+    padding-left: 10px;
+}
+
+.review {
+    margin-left: 30px;
+    margin: 10px;
+    margin-top: 40px;
+    color: rgb(5, 60, 226);
+    padding: 5px
+}
+
+.students {
+    margin: 20px;
+    padding: 10px;
+    background-color: rgb(113, 159, 216);
+}
+
+.contact {
+    color: rgb(35, 8, 206);
+    margin-left: 30px;
+    margin: 20px;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+input {
+    width: 100%;
+    margin: 5px;
+    padding: 3px;
+}
+
+textarea {
+    width: 100%;
+    margin: 5px;
+    padding: 3px;
+    padding-bottom: 10px;
+}
+
+.btns {
+    background-color: blue;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 30px;
+    flex-wrap: wrap;
+}

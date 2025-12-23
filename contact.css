@@ -1,0 +1,29 @@
+.contact {
+    color: rgb(35, 8, 206);
+    margin-left: 30px;
+    margin: 20px;
+    margin-top: 40px;
+    padding: 10px;
+}
+
+input {
+    width: 100%;
+    margin: 5px;
+    padding: 3px;
+}
+
+textarea {
+    width: 100%;
+    margin: 5px;
+    padding: 3px;
+    padding-bottom: 10px;
+}
+
+.btn1 {
+    background-color: blue;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+}
